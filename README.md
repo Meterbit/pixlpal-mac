@@ -54,3 +54,8 @@ ditto -c -k --keepParent build/Pixlpal.app build/Pixlpal.zip
 xcrun notarytool submit build/Pixlpal.zip --keychain-profile <profile> --wait
 xcrun stapler staple build/Pixlpal.app
 ```
+
+## Licence
+
+Pixlpal for Mac is free software under the GNU Lesser General Public License, version 3. See [LICENSE.md](LICENSE.md),
+[COPYING.LESSER](COPYING.LESSER) and [COPYING](COPYING).
